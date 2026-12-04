@@ -1,7 +1,7 @@
 # --- Day 1: Dusty Shed ---
 
 
-def part1(file_path):
+def dusty_shed(file_path, reverse):
     with open(file_path) as file:
         counts = {}
 
@@ -12,7 +12,7 @@ def part1(file_path):
     sorted_counts = sorted(
         counts.items(),
         key=lambda x: x[1],
-        reverse=True,
+        reverse=reverse,
     )
 
     multiplier = 1
@@ -21,3 +21,11 @@ def part1(file_path):
         multiplier *= identifier
 
     return multiplier
+
+
+def part1(file_path):
+    return dusty_shed(file_path, True)
+
+
+def part2(file_path):
+    return dusty_shed(file_path, False)
