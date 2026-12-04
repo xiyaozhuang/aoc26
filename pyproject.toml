@@ -1,0 +1,11 @@
+[build-system]
+requires = ["uv_build"]
+build-backend = "uv_build"
+
+[project]
+name = "aoc26"
+version = "0.1.0"
+requires-python = ">=3.15.2"
+
+[project.optional-dependencies]
+dev = ["pre-commit>=4.7.0", "pytest>=9.2.0"]
