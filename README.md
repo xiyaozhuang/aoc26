@@ -5,24 +5,58 @@ Solutions for the [Advent of Code 2026](https://adventofcode.com/2026), written 
 ## Table of Contents <!-- omit in toc -->
 
 - [1. Requirements](#1-requirements)
-- [2. Contributing](#2-contributing)
+- [2. Installation](#2-installation)
+- [3. Usage](#3-usage)
+- [4. Contributing](#4-contributing)
 
 ## 1. Requirements
 
 1. Python >= 3.15.2
 
-## 2. Contributing
+## 2. Installation
 
 1. Clone this repository:
 
-    `git clone https://github.com/xiyaozhuang/aoc26.git`
+    ```sh
+    git clone https://github.com/xiyaozhuang/aoc26.git
+    ```
 
-1. Create and activate a virtual environment
+2. Create and activate a virtual environment
 
-1. Install the project in editable mode with development dependencies:
+3. Install the project:
 
-    `pip install -e ".[dev]"`
+    ```sh
+    pip install .
+    ```
 
-1. Install pre-commit hooks:
+## 3. Usage
 
-    `pre-commit install`
+1. Create an `inputs/` directory:
+
+    ```sh
+    mkdir inputs
+    ```
+
+2. Store puzzle inputs as `.txt` files inside `inputs/`
+
+3. Run the main script to execute solutions for each day:
+
+    ```sh
+    python main.py
+    ```
+
+## 4. Contributing
+
+1. Follow the installation instructions until activating the virtual environment
+
+2. Install the project in editable mode with development dependencies:
+
+    ```sh
+    pip install -e ".[dev]"
+    ```
+
+3. Install pre-commit hooks:
+
+    ```sh
+    pre-commit install
+    ```
